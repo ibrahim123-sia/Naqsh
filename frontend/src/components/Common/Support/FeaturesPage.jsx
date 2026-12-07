@@ -24,9 +24,9 @@ const FeaturesPage = () => {
         "A straightforward 7-day exchange policy on unworn pieces — no runaround.",
     },
     {
-      title: "Flexible Payment",
+      title: "Cash on Delivery",
       description:
-        "Pay online via PayFast or Cash on Delivery — whichever is easier for you.",
+        "Pay the courier when your order arrives.",
     },
     {
       title: "Responsive Support",

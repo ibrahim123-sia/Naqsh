@@ -26,8 +26,6 @@ const products = [
     ],
     isFeatured: true,
     isPublished: true,
-    rating: 4.8,
-    numReviews: 22,
     tags: ["kundan", "bridal", "necklace-set"],
   },
   {
@@ -51,8 +49,6 @@ const products = [
     ],
     isFeatured: true,
     isPublished: true,
-    rating: 4.6,
-    numReviews: 15,
     tags: ["meenakari", "choker", "eid"],
   },
   {
@@ -75,8 +71,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.5,
-    numReviews: 11,
     tags: ["pearl", "layered", "everyday"],
   },
 
@@ -103,8 +97,6 @@ const products = [
     ],
     isFeatured: true,
     isPublished: true,
-    rating: 4.7,
-    numReviews: 34,
     tags: ["jhumka", "chandbali", "gold"],
   },
   {
@@ -127,8 +119,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.4,
-    numReviews: 9,
     tags: ["polki", "studs", "silver"],
   },
   {
@@ -151,8 +141,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.9,
-    numReviews: 18,
     tags: ["meenakari", "peacock", "jhumki"],
   },
 
@@ -178,8 +166,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.5,
-    numReviews: 13,
     tags: ["kundan", "adjustable", "ring"],
   },
   {
@@ -203,8 +189,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.3,
-    numReviews: 7,
     tags: ["antique", "oxidised", "cocktail-ring"],
   },
   {
@@ -228,8 +212,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.6,
-    numReviews: 10,
     tags: ["statement", "stone-studded", "ring"],
   },
 
@@ -257,8 +239,6 @@ const products = [
     ],
     isFeatured: true,
     isPublished: true,
-    rating: 4.9,
-    numReviews: 20,
     tags: ["kaleeray", "bridal", "bangles"],
   },
   {
@@ -282,8 +262,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.4,
-    numReviews: 12,
     tags: ["meenakari", "bangles", "stacking"],
   },
   {
@@ -307,8 +285,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.2,
-    numReviews: 6,
     tags: ["rhodium", "cuff", "minimal"],
   },
 
@@ -333,8 +309,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.3,
-    numReviews: 8,
     tags: ["layered", "chain", "pendant"],
   },
   {
@@ -357,8 +331,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.1,
-    numReviews: 5,
     tags: ["coin", "minimal", "pendant"],
   },
   {
@@ -382,8 +354,6 @@ const products = [
     ],
     isFeatured: true,
     isPublished: true,
-    rating: 4.7,
-    numReviews: 14,
     tags: ["emerald", "pendant-set", "formal"],
   },
 
@@ -409,8 +379,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.6,
-    numReviews: 16,
     tags: ["payal", "ghungroo", "anklet"],
   },
   {
@@ -434,8 +402,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.0,
-    numReviews: 4,
     tags: ["anklet", "chain", "everyday"],
   },
 
@@ -462,8 +428,6 @@ const products = [
     ],
     isFeatured: true,
     isPublished: true,
-    rating: 4.8,
-    numReviews: 19,
     tags: ["clutch", "bridal", "embellished"],
   },
   {
@@ -486,8 +450,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.5,
-    numReviews: 11,
     tags: ["clutch", "satin", "evening"],
   },
   {
@@ -510,8 +472,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.4,
-    numReviews: 8,
     tags: ["clutch", "beaded", "box-clutch"],
   },
 
@@ -537,8 +497,6 @@ const products = [
     ],
     isFeatured: true,
     isPublished: true,
-    rating: 4.7,
-    numReviews: 17,
     tags: ["organizer", "jewelry-box", "velvet"],
   },
   {
@@ -561,8 +519,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.3,
-    numReviews: 9,
     tags: ["organizer", "travel", "roll"],
   },
   {
@@ -585,8 +541,6 @@ const products = [
       },
     ],
     isPublished: true,
-    rating: 4.6,
-    numReviews: 6,
     tags: ["organizer", "armoire", "storage"],
   },
 ];

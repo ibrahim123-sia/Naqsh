@@ -10,8 +10,8 @@ const FeaturesSection = () => {
     },
     {
       icon: <HiOutlineCreditCard className="h-7 w-7" />,
-      title: "PAYFAST OR COD",
-      description: "Pay securely online or cash on delivery",
+      title: "CASH ON DELIVERY",
+      description: "Pay the courier when your order arrives",
     },
     {
       icon: <HiTruck className="h-7 w-7" />,

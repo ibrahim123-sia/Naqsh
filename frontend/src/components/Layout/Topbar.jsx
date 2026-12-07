@@ -9,7 +9,7 @@ const Topbar = () => {
         <div className="hidden md:block text-xs uppercase tracking-widest text-naqsh-ivory/70">Demo store</div>
 
         <div className="text-xs text-center flex-grow uppercase tracking-widest text-naqsh-ivory/70">
-          Free shipping on orders over Rs. 2,000 · PayFast & Cash on Delivery
+          Free shipping on orders over Rs. 2,000 · Cash on Delivery
         </div>
 
         <div className="text-xs hidden md:block">
