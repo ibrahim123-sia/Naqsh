@@ -1,8 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { TbBrandMeta } from "react-icons/tb";
-import { IoLogoInstagram } from "react-icons/io";
-import { RiTwitterXLine } from "react-icons/ri";
+import { FaWhatsapp } from "react-icons/fa";
+import { SIA_URL, WHATSAPP_DISPLAY, whatsappLink } from "../../config/site";
 import { toast } from "react-toastify";
 import axios from "axios";
 
@@ -106,30 +105,29 @@ const Footer = () => {
         </div>
 
         <div>
-          <h3 className="font-display text-lg mb-4">Connect With Us</h3>
-          <div className="flex items-center space-x-4 mb-6">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-naqsh-gold text-naqsh-ivory/60 transition-colors duration-200" aria-label="Facebook">
-              <TbBrandMeta className="h-5 w-5" />
-            </a>
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-naqsh-gold text-naqsh-ivory/60 transition-colors duration-200" aria-label="Instagram">
-              <IoLogoInstagram className="h-5 w-5" />
-            </a>
-            <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-naqsh-gold text-naqsh-ivory/60 transition-colors duration-200" aria-label="Twitter">
-              <RiTwitterXLine className="h-4 w-4" />
-            </a>
-          </div>
-          <p className="text-naqsh-ivory/60 text-sm">
-            <a href="mailto:developers@yesautomotiveservices.com" className="hover:text-naqsh-gold transition-colors duration-200">
-              developers@yesautomotiveservices.com
+          <h3 className="font-display text-lg mb-4">Questions or orders</h3>
+          <a
+            href={whatsappLink("Hi! I have a question about Naqsh (demo store).")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 min-h-[44px] px-4 border border-naqsh-gold/60 text-naqsh-ivory hover:bg-naqsh-gold hover:text-naqsh-noir text-sm transition-colors duration-200"
+          >
+            <FaWhatsapp className="h-5 w-5" aria-hidden="true" />
+            WhatsApp {WHATSAPP_DISPLAY}
+          </a>
+          <p className="text-naqsh-ivory/60 text-sm mt-4">
+            <span className="inline-block border border-naqsh-ivory/30 px-2 py-0.5 text-[11px] uppercase tracking-widest mr-2">Demo store</span>
+            by{" "}
+            <a href={SIA_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-naqsh-gold">
+              SIA Technologies
             </a>
           </p>
-          <p className="text-naqsh-ivory/40 text-sm mt-2">Mon-Sat: 10AM - 7PM</p>
         </div>
       </div>
 
       <div className="container mx-auto mt-12 px-4 lg:px-0 border-t border-naqsh-ivory/10 pt-6">
         <p className="text-naqsh-ivory/40 text-sm text-center">
-          © {new Date().getFullYear()} Naqsh. All Rights Reserved.
+          © {new Date().getFullYear()} Naqsh. Demo store by SIA Technologies.
         </p>
       </div>
     </footer>
